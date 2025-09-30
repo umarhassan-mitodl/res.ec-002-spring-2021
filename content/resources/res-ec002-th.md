@@ -4,6 +4,8 @@ description: ''
 file: /courses/res-ec-002-lean-research-skills-for-conducting-interviews-spring-2021/d2860f97af2834beee364e64b000a2e2_RES-EC002-th.jpg
 file_size: 30150
 file_type: image/jpeg
+hide_download: true
+hide_download_original: null
 image_metadata:
   caption: Conducting interviews is a qualitative research method that can be used
     in a variety of fields, including business, design, and many social sciences.
